@@ -1,12 +1,5 @@
-# Docker volumes
 db/
-
-# WordPress uploads
 wp-content/uploads/
-
-# Logs
 *.log
-
-# System files
 .DS_Store
 .env
